@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BesideMe — AI Photo Studio for Your Companion Doll</title>
+  <meta name="description" content="BesideMe is an AI photo studio for companion doll owners. Dress her, pose her, choose the light, then generate true-to-life photographs. Join the closed Android beta.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ ANNOUNCEMENT BANNER ============ -->
+  <button type="button" class="banner js-copy" data-copy-email="dollmuse33@gmail.com" data-icon="ph-fill ph-envelope-simple">
+    <i class="copy-icon ph-fill ph-envelope-simple" aria-hidden="true"></i>
+    <span class="banner-text">Join the BesideMe beta — copy our email:</span>
+    <span class="copy-label banner-email">dollmuse33@gmail.com</span>
+  </button>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 84 C 39 74 14 60 14 38 C14 24 24 15 36 15 C45 15 50 21 50 25 C50 21 55 15 64 15 C76 15 86 24 86 38 C86 60 61 74 50 84 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-word">Beside<span class="accent">Me</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#inside">Inside the app</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <button type="button" class="copy-btn copy-btn--nav js-copy" data-copy-email="dollmuse33@gmail.com" data-icon="ph ph-copy">
+        <i class="copy-icon ph ph-copy" aria-hidden="true"></i>
+        <span class="copy-label">dollmuse33@gmail.com</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow-badge">
+          <span class="eyebrow-badge__label">AI Photo Studio</span>
+          <span class="eyebrow-badge__age">18+</span>
+        </div>
+        <h1 class="hero-title">Take her out<br>into <span class="accent">the world.</span></h1>
+        <p class="hero-sub">BesideMe is an AI photo studio for your companion doll. Dress her, pose her, choose the light — then generate true-to-life photographs anywhere you imagine.</p>
+
+        <div class="hero-actions">
+          <button type="button" class="copy-btn copy-btn--hero js-copy" data-copy-email="dollmuse33@gmail.com" data-icon="ph-fill ph-envelope-simple">
+            <i class="copy-icon ph-fill ph-envelope-simple" aria-hidden="true"></i>
+            <span class="copy-label">dollmuse33@gmail.com</span>
+          </button>
+          <a href="#how" class="btn btn--ghost"><i class="ph ph-play-circle" aria-hidden="true"></i>See how it works</a>
+        </div>
+        <p class="hero-note">Tap the address to copy it, then email us to join the closed beta — include the Google account you'll use to install.</p>
+
+        <ul class="trust">
+          <li><i class="ph ph-lock-simple" aria-hidden="true"></i>Private by design</li>
+          <li><i class="ph ph-shield-check" aria-hidden="true"></i>Uploads screened</li>
+          <li><i class="ph ph-android-logo" aria-hidden="true"></i>Android · 18+</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-wrap">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone">
+            <div class="phone-screen">
+              <img src="assets/hero.jpg" alt="A photograph of a companion doll created with BesideMe" class="phone-photo">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-brand" aria-hidden="true">
+                <span class="brand-mark brand-mark--sm">
+                  <svg width="16" height="16" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 84 C 39 74 14 60 14 38 C14 24 24 15 36 15 C45 15 50 21 50 25 C50 21 55 15 64 15 C76 15 86 24 86 38 C86 60 61 74 50 84 Z" fill="currentColor"/></svg>
+                </span>
+                <span>BesideMe</span>
+              </div>
+              <div class="phone-tags">
+                <span class="tag">Standing</span>
+                <span class="tag">Full body</span>
+                <span class="tag">Overcast light</span>
+              </div>
+            </div>
+          </div>
+          <div class="chip chip--speed">
+            <i class="ph-fill ph-sparkle accent" aria-hidden="true"></i>
+            <span>Generated in 58s</span>
+          </div>
+          <div class="chip chip--doll">
+            <img src="assets/avatar.jpg" alt="" class="chip-avatar">
+            <span class="chip-doll__text"><strong>Sam</strong>Your doll · 4 refs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="stats-card">
+      <div class="stat"><div class="stat-value">21</div><div class="stat-label">poses + custom</div></div>
+      <div class="stat"><div class="stat-value">20</div><div class="stat-label">lighting looks</div></div>
+      <div class="stat"><div class="stat-value">12</div><div class="stat-label">mood &amp; vibe presets</div></div>
+      <div class="stat"><div class="stat-value">~60s</div><div class="stat-label">per finished photo</div></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how" class="section section--how">
+    <p class="eyebrow eyebrow--center">How it works</p>
+    <h2 class="h2 h2--center">From doll to photo in four steps</h2>
+    <p class="lead lead--center">Set her up once, then compose an entire shoot from a single screen.</p>
+    <div class="steps-grid">
+      <article class="step-card">
+        <div class="step-top"><span class="step-icon"><i class="ph ph-user-plus"></i></span><span class="step-num">01</span></div>
+        <h3 class="step-title">Add your doll</h3>
+        <p class="step-body">Upload a few reference photos once. BesideMe learns her exact face and proportions.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-top"><span class="step-icon"><i class="ph ph-t-shirt"></i></span><span class="step-num">02</span></div>
+        <h3 class="step-title">Dress &amp; set the scene</h3>
+        <p class="step-body">Pick an outfit and a background from your saved libraries — or add new ones.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-top"><span class="step-icon"><i class="ph ph-camera"></i></span><span class="step-num">03</span></div>
+        <h3 class="step-title">Direct the shot</h3>
+        <p class="step-body">Choose a pose, camera angle, gaze, expression, vibe and natural light.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-top"><span class="step-icon"><i class="ph ph-sparkle"></i></span><span class="step-num">04</span></div>
+        <h3 class="step-title">Generate</h3>
+        <p class="step-body">Tap once. Your upscaled photo is composed in about 30 to 90 seconds.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section section--features">
+    <div class="section-head">
+      <p class="eyebrow">Why owners love it</p>
+      <h2 class="h2">A whole studio, built around <span class="accent">her</span></h2>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-user-focus"></i></span><h3 class="feature-title">True-to-life likeness</h3><p class="feature-body">Her identity and proportions stay consistent in every single shot.</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-person-simple-walk"></i></span><h3 class="feature-title">21 poses, plus custom</h3><p class="feature-body">From standing to lying down — or describe your own pose in words.</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-sun"></i></span><h3 class="feature-title">20 natural-light looks</h3><p class="feature-body">Golden hour, blue hour, overcast, lens flare and more — day or night.</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-images"></i></span><h3 class="feature-title">Outfit &amp; scene libraries</h3><p class="feature-body">Save looks and backgrounds once, then reuse them across every shoot.</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-lock-simple"></i></span><h3 class="feature-title">Private by default</h3><p class="feature-body">A personal creative studio — never a public feed, never shared.</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="ph ph-shield-check"></i></span><h3 class="feature-title">Screened uploads</h3><p class="feature-body">Every upload passes an automatic nudity screen before it is saved.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ INSIDE THE APP ============ -->
+  <section id="inside" class="section--inside">
+    <div class="inside-head">
+      <p class="eyebrow">Inside the app</p>
+      <h2 class="h2">Take a look around</h2>
+      <p class="lead">Every parameter of the shot — doll, outfit, scene, pose, framing and light — lives on one calm, tappable screen.</p>
+    </div>
+    <div class="rail">
+      <div class="rail-item"><img src="assets/shot_01.jpg" alt="BesideMe app — home screen"></div>
+      <div class="rail-item"><img src="assets/shot_02.jpg" alt="BesideMe app — doll setup"></div>
+      <div class="rail-item"><img src="assets/shot_03.jpg" alt="BesideMe app — dressing screen"></div>
+      <div class="rail-item"><img src="assets/shot_04.jpg" alt="BesideMe app — directing the shot"></div>
+      <div class="rail-item"><img src="assets/shot_05.jpg" alt="BesideMe app — lighting options"></div>
+      <div class="rail-item"><img src="assets/shot_06.jpg" alt="BesideMe app — results"></div>
+      <div class="rail-item"><img src="assets/shot_07.jpg" alt="BesideMe app — library"></div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="section section--gallery">
+    <div class="gallery-head">
+      <p class="eyebrow">The results</p>
+      <h2 class="h2">Made with BesideMe</h2>
+      <p class="lead">Real photographs generated by owners during early testing — her likeness, held steady across every scene, outfit and time of day.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item"><img src="assets/g1.jpg" alt="Photo created with BesideMe"></figure>
+      <figure class="gallery-item"><img src="assets/g2.jpg" alt="Photo created with BesideMe"></figure>
+      <figure class="gallery-item"><img src="assets/g3.jpg" alt="Photo created with BesideMe"></figure>
+      <figure class="gallery-item"><img src="assets/g4.jpg" alt="Photo created with BesideMe"></figure>
+      <figure class="gallery-item"><img src="assets/g5.jpg" alt="Photo created with BesideMe"></figure>
+      <figure class="gallery-item"><img src="assets/g6.jpg" alt="Photo created with BesideMe"></figure>
+    </div>
+  </section>
+
+  <!-- ============ BETA ============ -->
+  <section id="beta" class="beta">
+    <div class="beta-inner">
+      <div class="beta-badge"><i class="ph-fill ph-android-logo" aria-hidden="true"></i><span>Closed beta · Android</span></div>
+      <h2 class="beta-title">Be one of the first to try BesideMe</h2>
+      <p class="beta-lead">We're running a limited closed beta on Google Play. Email us to request an invite — include the Google account you'll use to download the app — and help shape BesideMe before its public launch.</p>
+
+      <div class="beta-steps">
+        <article class="beta-step"><span class="beta-step__icon"><i class="ph ph-envelope-simple"></i></span><h3>Email us to join</h3><p>Send a quick note to dollmuse33@gmail.com saying you would like to join the BesideMe beta.</p></article>
+        <article class="beta-step"><span class="beta-step__icon"><i class="ph ph-google-logo"></i></span><h3>Include your Google email</h3><p>Add the email tied to your Google Play account so we can add you to the test.</p></article>
+        <article class="beta-step"><span class="beta-step__icon"><i class="ph ph-android-logo"></i></span><h3>Get the invite &amp; install</h3><p>We send you the Google Play invite — install BesideMe and start creating.</p></article>
+      </div>
+
+      <div class="beta-cta-wrap">
+        <button type="button" class="copy-btn copy-btn--beta js-copy" data-copy-email="dollmuse33@gmail.com" data-icon="ph-fill ph-envelope-simple">
+          <i class="copy-icon ph-fill ph-envelope-simple" aria-hidden="true"></i>
+          <span class="copy-label">dollmuse33@gmail.com</span>
+        </button>
+        <p class="beta-hint">Copy the address above, then email us to join — just say you'd like to participate.</p>
+        <p class="beta-fine">Closed testing on Google Play · 18+. A Google account is required to install — include the one you'll use and we'll add you to the test. iOS is coming later.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand brand--footer">
+        <span class="brand-mark brand-mark--soft" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 84 C 39 74 14 60 14 38 C14 24 24 15 36 15 C45 15 50 21 50 25 C50 21 55 15 64 15 C76 15 86 24 86 38 C86 60 61 74 50 84 Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-word"><span class="footer-word">Beside</span><span class="soft">Me</span></span>
+      </div>
+      <p class="footer-note">BesideMe is an 18+ creative tool for owners of companion dolls. It generates non-explicit, clothed photographs from your own reference photos; every upload is screened for nudity before it is saved.</p>
+      <span class="copyright">© 2026 BesideMe</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
